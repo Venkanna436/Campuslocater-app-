@@ -1,1 +1,1 @@
-# Campuslocater-app-
+# Campus-locater-app
